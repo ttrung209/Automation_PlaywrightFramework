@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Playwright outputs
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Environment
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
